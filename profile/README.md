@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/static/stories-full-name-horizontal-v1.png" alt="Stories on Hand" width="300"></p>
+![Stories on Hand](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/docs/images/stories-wordmark.png)
 
 ## Your reading and watching, together.
 
