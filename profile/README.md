@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/spark.svg" width="56" alt="">
+  <img src="https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/static/stories-mark.png" width="56" alt="">
   <h1>Stories on Hand</h1>
   <p><strong>What’s on tonight?</strong></p>
   <p>One self-hosted app for discovering, requesting and organizing movies, TV and anime.</p>
