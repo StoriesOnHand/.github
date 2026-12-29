@@ -1,28 +1,24 @@
-![Stories on Hand](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/docs/images/stories-wordmark.png)
+<div align="center">
+  <img src="https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/spark.svg" width="56" alt="">
+  <h1>Stories on Hand</h1>
+  <p><strong>What’s on tonight?</strong></p>
+  <p>One self-hosted app for discovering, requesting and organizing movies, TV and anime.</p>
+  <p><a href="https://storiesonhand.com">Explore the website</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand#quick-start">Install with Docker</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand/blob/main/docs/PYTHON_UPGRADE.md">Upgrade from Python</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand">View source</a></p>
+</div>
 
-## Your reading and watching, together.
+[![Stories on Hand running on desktop with a featured film and library shelf](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/discover.jpg)](https://github.com/StoriesOnHand/StoriesOnHand)
 
-A self-hosted app to discover, request and organize movies, shows, books,
-audiobooks and illustrated reading. One place to see what is requested and
-what is ready in your library.
+## A closer look
 
-**[Explore the project](https://github.com/StoriesOnHand/StoriesOnHand)** · **[Try the demo](https://demo.storiesonhand.com)** · **[Install with Docker](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/docs/INSTALL.md)** · **[Help](https://storiesonhand.com/help)**
+| Discover | Request | Follow along |
+| :--- | :--- | :--- |
+| ![Mobile Discover view](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/mobile.jpg) | ![Quality and destination choices](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/options.jpg) | ![Progress on household requests](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/requests.jpg) |
+| Browse shelves, check the release calendar and save a watchlist. | Let the server choose a folder and quality, or pick a release yourself as an admin. | See what’s waiting, what’s downloading and what’s ready to play. |
 
-![Discover — actual interface with fictional demo titles](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/docs/images/discover-desktop.png)
+Screenshots use sample data. Bring your own media, download clients and playback server.
 
-<details>
-<summary>Requests and mobile screenshots</summary>
+## Join the project
 
-![Request progress](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/docs/images/requests-desktop.png)
+[Report a bug](https://github.com/StoriesOnHand/StoriesOnHand/issues) · [Contribution guide](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/SECURITY.md)
 
-<img src="https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/docs/images/discover-phone.png" alt="Stories on Hand on a phone" width="280">
-
-</details>
-
-**Public beta · Open source · AGPL-3.0-only**
-
-Connect your media servers, readers, Prowlarr and download clients. Keep your
-existing management apps installed and pause them while testing the same writable
-libraries. [Current scope and limitations](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/REPLACEMENT_REVIEW.md).
-
-Use only content you are legally entitled to access. [Responsible use](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/DISCLAIMER.md) · [AI assistance disclosure](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/AI_DISCLOSURE.md) · [Report a bug](https://github.com/StoriesOnHand/StoriesOnHand/issues)
+[AGPL-3.0-only](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/LICENSE) · [Responsible use](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/DISCLAIMER.md) · [AI disclosure](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/AI_DISCLOSURE.md)
