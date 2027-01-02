@@ -1,21 +1,23 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/static/stories-mark.png" width="56" alt="">
-  <h1>Stories on Hand</h1>
-  <p><strong>What’s on tonight?</strong></p>
-  <p>One self-hosted app for discovering, requesting and organizing movies, TV and anime.</p>
-  <p><a href="https://storiesonhand.com">Explore the website</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand#quick-start">Install with Docker</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand/blob/main/docs/PYTHON_UPGRADE.md">Upgrade from Python</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand">View source</a></p>
+  <img src="https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/assets/banner.png" width="100%" alt="Stories on Hand">
+  <p align="center"><strong>Discover movies, TV and anime, then follow each request all the way to your library.</strong></p>
+  <p align="center">
+    <a href="https://demo.storiesonhand.com/settings?tab=updates"><img height="20" alt="Published app version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstoriesonhand.com%2Fupdates.json&amp;query=%24.releases%5B0%5D.version&amp;prefix=v&amp;label=release&amp;labelColor=060c24&amp;color=5183fd&amp;cacheSeconds=300"></a>
+    <a href="https://github.com/StoriesOnHand/StoriesOnHand/pkgs/container/storiesonhand"><img height="20" alt="Docker image on GHCR" src="https://img.shields.io/badge/Docker-GHCR-5183fd?labelColor=060c24&amp;logo=docker&amp;logoColor=white"></a>
+    <a href="https://discord.gg/fdKvVHny85"><img height="20" alt="Discord" src="https://img.shields.io/badge/Discord-Join%20us-5183fd?labelColor=060c24&amp;logo=discord&amp;logoColor=white"></a>
+  </p>
+  <p align="center"><a href="https://storiesonhand.com">Website</a> · <a href="https://demo.storiesonhand.com">Live demo</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand#quick-start">Quick start</a> · <a href="https://storiesonhand.com/help">Help</a> · <a href="https://github.com/StoriesOnHand/StoriesOnHand/releases/latest">Release notes</a></p>
 </div>
 
-[![Stories on Hand running on desktop with a featured film and library shelf](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/discover.jpg)](https://github.com/StoriesOnHand/StoriesOnHand)
+[![Discover on desktop](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/docs/images/discover-desktop.png)](https://demo.storiesonhand.com/discover)
 
-## A closer look
+## From request to movie night
 
-| Discover | Request | Follow along |
-| :--- | :--- | :--- |
-| ![Mobile Discover view](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/mobile.jpg) | ![Quality and destination choices](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/options.jpg) | ![Progress on household requests](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/storiesonhand_web/site/requests.jpg) |
-| Browse shelves, check the release calendar and save a watchlist. | Let the server choose a folder and quality, or pick a release yourself as an admin. | See what’s waiting, what’s downloading and what’s ready to play. |
+Browse in Simple, manage approvals in Pro and see what’s waiting, downloading or ready to play. Keep using Plex, Jellyfin or Emby for playback.
 
-Screenshots use sample data. Bring your own media, download clients and playback server.
+[![Track your household requests](https://raw.githubusercontent.com/StoriesOnHand/StoriesOnHand/main/docs/images/requests-desktop.png)](https://demo.storiesonhand.com/requests)
+
+[See mobile screenshots](https://github.com/StoriesOnHand/StoriesOnHand#screenshots) · [Upgrade an existing installation](https://github.com/StoriesOnHand/StoriesOnHand/blob/main/docs/PYTHON_UPGRADE.md)
 
 ## Join the project
 
